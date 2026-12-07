@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+My name is Jason. I use to troubleshoot aircraft; now I troubleshoot software.  I traded aircraft maintenance manuals for software documentation, and a toolbox for a keyboard.  I enjoy designing and building practical tools that make people's lives and jobs a little easier.
+
+- 🌱 I'm currently working on a orbital body simulator.
+- 🤔 I’m looking for new and challenging projects to contribute to.
+- 🔭 I also enjoy learning about astrophysics.
+
 <!--
 **Jason-Newell/jason-newell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
